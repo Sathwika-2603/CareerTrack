@@ -117,15 +117,19 @@ Make sure MongoDB and the backend server are running before using the applicatio
 
 ## AI-Assisted Development – Code0
 
-The Code0 VS Code extension was used during selected development activities.
+Code0 was used as an AI coding assistant during selected stages of CareerTrack development.
 
-1. **Project planning:** Used Code0 to explore the initial CareerTrack dashboard structure and feature requirements. Reviewed the proposed structure before implementation.
+The following activities were performed:
 
-2. **Initial UI generation:** Used Code0 to assist with generating the initial React dashboard structure. Reviewed and adapted the generated code during development.
+1. **Frontend Dashboard Planning:** Generated and reviewed a 10-task dashboard implementation plan. The tasks were not executed.
+2. **Frontend Code Review:** Reviewed `AddApplicationForm.jsx`, `RecentApplicationsTable.jsx`, and `App.jsx` and provided improvement suggestions.
+3. **Backend Code Review:** Reviewed `server.js`, `Application.js`, and `applicationRoutes.js` and suggested improvements to validation, CRUD operations, and error handling.
 
-3. **Component development:** Used Code0 to assist with component-related development, including the dashboard layout. Independently checked the resulting files and integrated the required components.
+**Independent Verification:** I reviewed the AI-generated suggestions and independently tested the application through the browser and Postman.
 
-**Independent verification:** Tested the application in the browser, checked backend API responses using Postman, verified MongoDB persistence, and manually debugged and corrected implementation issues.
+**Detailed Documentation:** See [Code0 Development Documentation](Code0-Development-Documentation.md).
+
+**Screenshot Evidence:** Available in the `Code0-Evidence` folder.
 
 ## Known Limitations
 - The application does not currently include user authentication.
